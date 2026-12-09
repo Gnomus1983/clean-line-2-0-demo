@@ -1,1 +1,26 @@
 .vercel
+# --- перенос на ThinkPad 09.12 ---
+node_modules/
+.env
+.env.*
+!.env.example
+!.env.sample
+.dev.vars
+.wrangler/
+.cache/
+.next/cache/
+.DS_Store
+__pycache__/
+.venv/
+venv/
+*.log
+*.mov
+*.MOV
+*.mkv
+*.avi
+KLYUCHI*
+.npm-cache/
+npm-cache/
+output/playwright/
+test-results/
+playwright-report/
